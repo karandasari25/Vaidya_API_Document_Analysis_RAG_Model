@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-dotenv==1.0.0
+langchain
+langchain-openai
+langchain-community
+azure-identity==1.15.0
+azure-keyvault-secrets==4.7.0
+python-multipart==0.0.6
+pypdf==3.17.1
+requests>=2.31.0
+faiss-cpu
